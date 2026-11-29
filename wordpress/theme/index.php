@@ -16,15 +16,23 @@
   <meta property="og:title"       content="RSSA Lugano — Russian Speaking Student Association at USI">
   <meta property="og:description" content="A welcoming, non-profit community for Russian-speaking students at USI Lugano. Open to all. Events every semester.">
   <meta property="og:locale"      content="en_US">
+  <meta property="og:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=ink-blue-20261112">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RSSA Lugano — Russian Speaking Student Association">
 
   <!-- ─── Twitter / X Card ────────────────────────────────── -->
-  <meta name="twitter:card"        content="summary">
+  <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="RSSA Lugano — Russian Speaking Student Association at USI">
   <meta name="twitter:description" content="A welcoming, non-profit community for Russian-speaking students at USI Lugano.">
+  <meta name="twitter:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=ink-blue-20261112">
   <!-- ─── Identity & theme ────────────────────────────────── -->
   <meta name="author"      content="RSSA Lugano">
-  <meta name="theme-color" content="#a03020">
-  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri("icon.svg")); ?>" type="image/svg+xml">
+  <meta name="theme-color" content="#0c334c">
+  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('icon.svg')); ?>?ver=ink-blue-20261112" type="image/svg+xml">
+  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('images/favicon-32.png')); ?>?ver=ink-blue-20261112" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="<?php echo esc_url(get_theme_file_uri('images/apple-touch-icon.png')); ?>?ver=ink-blue-20261112" sizes="180x180">
+  <link rel="manifest" href="<?php echo esc_url(get_theme_file_uri('site.webmanifest')); ?>?ver=ink-blue-20261112">
   <!-- ─── Fonts ───────────────────────────────────────────── -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +50,7 @@
         "@id": "https://rssa.usi.ch/#organization",
         "name": "Russian Speaking Student Association",
         "alternateName": "RSSA Lugano",
+        "logo": "<?php echo esc_url(get_theme_file_uri('images/rssa-emblem.png')); ?>",
         "url": "https://rssa.usi.ch/",
         "description": "A welcoming, non-political, non-profit student association at the Università della Svizzera italiana in Lugano, Switzerland. Open to all USI students.",
         "foundingDate": "2025",
@@ -85,7 +94,7 @@
     <div class="container">
       <div class="nav__bar">
         <a href="#" class="nav__logo" aria-label="RSSA Lugano — Return to top">
-          <img class="nav__logo-img" src="<?php echo esc_url(rssa_image('image_1')); ?>" alt="<?php echo esc_attr(rssa_image_alt('image_1')); ?>" width="1254" height="1254">
+          <img class="nav__logo-img" src="<?php echo esc_url(rssa_image('image_1')); ?>" alt="<?php echo esc_attr(rssa_image_alt('image_1')); ?>" width="1260" height="580">
         </a>
         <nav class="nav__links" aria-label="Primary">
           <a class="nav__link" href="#about">About</a>
@@ -300,6 +309,46 @@
               </div>
             </div>
           </article>
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img src="<?php echo esc_url(rssa_image('image_6')); ?>"
+                   alt="<?php echo esc_attr(rssa_image_alt('image_6')); ?>"
+                   width="827" height="1063" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <p class="team-card__role"><?php echo rssa_text('text_45'); ?></p>
+              <h3 class="team-card__name"><?php echo rssa_text('text_46'); ?></h3>
+              <?php if (trim(rssa_text('text_47')) !== '') : ?>
+                <p class="team-card__bio"><?php echo rssa_text('text_47'); ?></p>
+              <?php endif; ?>
+              <div class="team-card__socials">
+                <a class="team-card__social" href="https://www.linkedin.com/in/alexandr-skuratov/" target="_blank" rel="noopener noreferrer" aria-label="Alexander on LinkedIn">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img src="<?php echo esc_url(rssa_image('image_7')); ?>"
+                   alt="<?php echo esc_attr(rssa_image_alt('image_7')); ?>"
+                   width="1928" height="2571" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <p class="team-card__role"><?php echo rssa_text('text_48'); ?></p>
+              <h3 class="team-card__name"><?php echo rssa_text('text_49'); ?></h3>
+              <?php if (trim(rssa_text('text_50')) !== '') : ?>
+                <p class="team-card__bio"><?php echo rssa_text('text_50'); ?></p>
+              <?php endif; ?>
+              <div class="team-card__socials">
+                <a class="team-card__social" href="https://www.linkedin.com/in/antonina-kalinichenko-296359438/" target="_blank" rel="noopener noreferrer" aria-label="Antonina on LinkedIn">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -411,7 +460,7 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <p class="footer__logo"><?php echo rssa_text('text_39'); ?></p>
+          <a class="footer__logo footer__brand-link" href="#" aria-label="RSSA Lugano — Return to top"><img class="footer__logo-img" src="<?php echo esc_url(get_theme_file_uri('images/rssa-header-light.svg')); ?>" alt="RSSA Lugano" width="1260" height="580" loading="lazy"></a>
           <p class="footer__tagline"><?php echo rssa_text('text_40'); ?></p>
           <p class="footer__disclaimer"><?php echo rssa_text('text_41'); ?></p>
         </div>

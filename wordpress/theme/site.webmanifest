@@ -1,0 +1,20 @@
+{
+  "name": "RSSA Lugano",
+  "short_name": "RSSA",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F4F1EB",
+  "theme_color": "#0C334C",
+  "icons": [
+    {
+      "src": "images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -161,6 +161,42 @@
     "type": "text",
     "default": "About to complete his Master's degree in Fintech at USI."
   },
+  "text_45": {
+    "label": "Alexander role",
+    "section": "team",
+    "type": "text",
+    "default": "Team member"
+  },
+  "text_46": {
+    "label": "Alexander name",
+    "section": "team",
+    "type": "text",
+    "default": "Alexander<br>Skuratov"
+  },
+  "text_47": {
+    "label": "Alexander biography",
+    "section": "team",
+    "type": "text",
+    "default": ""
+  },
+  "text_48": {
+    "label": "Antonina role",
+    "section": "team",
+    "type": "text",
+    "default": "Team member"
+  },
+  "text_49": {
+    "label": "Antonina name",
+    "section": "team",
+    "type": "text",
+    "default": "Antonina<br>Kalinichenko"
+  },
+  "text_50": {
+    "label": "Antonina biography",
+    "section": "team",
+    "type": "text",
+    "default": ""
+  },
   "text_27": {
     "label": "Contact heading",
     "section": "connect",
@@ -273,7 +309,7 @@
     "label": "RSSA Lugano",
     "section": "Photos",
     "type": "image",
-    "default": "images/logo.png",
+    "default": "images/rssa-header.svg",
     "alt": "RSSA Lugano"
   },
   "image_2": {
@@ -303,5 +339,19 @@
     "type": "image",
     "default": "images/aleksandr.avif",
     "alt": "Aleksandr Volkov, Treasurer of RSSA Lugano"
+  },
+  "image_6": {
+    "label": "Alexander Skuratov photo",
+    "section": "Photos",
+    "type": "image",
+    "default": "images/alexander-skuratov.jpg",
+    "alt": "Alexander Skuratov, RSSA team member"
+  },
+  "image_7": {
+    "label": "Antonina Kalinichenko photo",
+    "section": "Photos",
+    "type": "image",
+    "default": "images/antonina-kalinichenko.jpg",
+    "alt": "Antonina Kalinichenko, RSSA team member"
   }
 }

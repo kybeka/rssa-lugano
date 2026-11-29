@@ -45,7 +45,7 @@ Description: RSSA design with controlled text and photo editing.
   --t-slow: 700ms;
 
   /* Structural */
-  --nav-h: 82px;
+  --nav-h: 104px;
 
   /* Dark-section tokens (footer) */
   --c-dark-bg:     oklch(14%   0.008 265);
@@ -106,7 +106,7 @@ address { font-style: normal; }
   align-items: center;
 }
 .nav__logo-img {
-  height: 90px;
+  height: 72px;
   width: auto;
   display: block;
 }
@@ -179,6 +179,7 @@ address { font-style: normal; }
 .nav__drawer-link:hover { color: var(--c-accent); }
 
 @media (max-width: 780px) {
+  :root { --nav-h: 96px; }
   .nav__links { display: none; }
   .nav__toggle { display: flex; }
 }
@@ -572,12 +573,15 @@ address { font-style: normal; }
 
 /* ─── TEAM ────────────────────────────────────────────────── */
 .team__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--c-border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-7) 1px;
 }
 .team-card {
+  flex: 0 0 calc((100% - 2px) / 3);
+  min-width: 0;
+  box-shadow: 0 0 0 1px var(--c-border);
   display: flex;
   flex-direction: column;
   background: var(--c-bg);
@@ -649,10 +653,10 @@ address { font-style: normal; }
 .team-card__social:hover { color: var(--c-accent); }
 .team-card__social svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
 @media (max-width: 860px) {
-  .team__grid { grid-template-columns: 1fr 1fr; }
+  .team-card { flex-basis: calc((100% - 1px) / 2); }
 }
 @media (max-width: 520px) {
-  .team__grid { grid-template-columns: 1fr; }
+  .team-card { flex-basis: 100%; }
 }
 
 /* ─── LATEST ─────────────────────────────────────────────── */
@@ -1041,3 +1045,8 @@ dialog.rssa-photo-viewer[open] {display:block !important}
 .rssa-announcements.rssa-masonry {grid-auto-rows:1px;grid-auto-flow:dense;row-gap:0}
 .rssa-announcement > img {max-height:400px;object-fit:contain;background:#f5f6f7}
 @media(max-width:650px){.rssa-announcement > img{max-height:360px}}
+
+/* Ink Blue brand assets retain their proportions at every viewport. */
+.footer__brand-link{display:inline-block;line-height:0}
+.footer__logo-img{display:block;width:220px;height:auto;max-width:100%}
+@media(max-width:780px){.nav__logo-img{height:64px}}

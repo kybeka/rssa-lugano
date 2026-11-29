@@ -29,9 +29,40 @@ if (revision && !/^[a-f0-9]{40}$/.test(revision)) throw new Error('Invalid relea
 const themeRoot = '/usi_rssa/docs/wp-content/themes/rssa';
 const pluginRoot = '/usi_rssa/docs/wp-content/plugins/rssa-telegram';
 // Explicit allowlist: no runtime, accounts, database, uploads or importers.
-const themeFiles = ['functions.php','gallery.php','index.php','contact.php','content.json','script.js','editor.js','style.css','icon.svg',
-  'images/david.jpg','images/katherine.avif','images/david.avif','images/katherine.jpg','images/logo.png',
-  'images/aleksandr.avif','images/group-photo.avif','images/aleksandr.jpg'];
+const themeFiles = [
+  "functions.php",
+  "gallery.php",
+  "index.php",
+  "contact.php",
+  "content.json",
+  "script.js",
+  "editor.js",
+  "style.css",
+  "icon.svg",
+  "images/david.jpg",
+  "images/katherine.avif",
+  "images/david.avif",
+  "images/katherine.jpg",
+  "images/logo.png",
+  "images/aleksandr.avif",
+  "images/group-photo.avif",
+  "images/aleksandr.jpg",
+  "images/alexander-skuratov.jpg",
+  "images/antonina-kalinichenko.jpg",
+  "images/rssa-header.svg",
+  "images/rssa-header-light.svg",
+  "images/rssa-header-web.png",
+  "images/rssa-sharing.png",
+  "images/rssa-emblem.png",
+  "images/favicon-32.png",
+  "images/favicon-192.png",
+  "images/favicon.png",
+  "images/apple-touch-icon.png",
+  "images/rssa-social-lettered-light.png",
+  "images/rssa-social-lettered-dark.png",
+  "favicon.ico",
+  "site.webmanifest"
+];
 const files = themeFiles.map(name => [path.join(source, 'theme', name), `${themeRoot}/${name}`]);
 files.push([path.join(source,'rssa-telegram.php'), `${pluginRoot}/rssa-telegram.php`]);
 for (const [local] of files) {
