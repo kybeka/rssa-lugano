@@ -16,7 +16,7 @@
   <meta property="og:title"       content="RSSA Lugano — Russian Speaking Student Association at USI">
   <meta property="og:description" content="A welcoming, non-profit community for Russian-speaking students at USI Lugano. Open to all. Events every semester.">
   <meta property="og:locale"      content="en_US">
-  <meta property="og:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=ink-blue-20261112">
+  <meta property="og:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=approved-v11-20261129">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="RSSA Lugano — Russian Speaking Student Association">
@@ -25,14 +25,14 @@
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="RSSA Lugano — Russian Speaking Student Association at USI">
   <meta name="twitter:description" content="A welcoming, non-profit community for Russian-speaking students at USI Lugano.">
-  <meta name="twitter:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=ink-blue-20261112">
+  <meta name="twitter:image" content="<?php echo esc_url(get_theme_file_uri('images/rssa-sharing.png')); ?>?ver=approved-v11-20261129">
   <!-- ─── Identity & theme ────────────────────────────────── -->
   <meta name="author"      content="RSSA Lugano">
   <meta name="theme-color" content="#0c334c">
-  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('icon.svg')); ?>?ver=ink-blue-20261112" type="image/svg+xml">
-  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('images/favicon-32.png')); ?>?ver=ink-blue-20261112" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="<?php echo esc_url(get_theme_file_uri('images/apple-touch-icon.png')); ?>?ver=ink-blue-20261112" sizes="180x180">
-  <link rel="manifest" href="<?php echo esc_url(get_theme_file_uri('site.webmanifest')); ?>?ver=ink-blue-20261112">
+  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('icon.svg')); ?>?ver=approved-v11-20261129" type="image/svg+xml">
+  <link rel="icon" href="<?php echo esc_url(get_theme_file_uri('images/favicon-32.png')); ?>?ver=approved-v11-20261129" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="<?php echo esc_url(get_theme_file_uri('images/apple-touch-icon.png')); ?>?ver=approved-v11-20261129" sizes="180x180">
+  <link rel="manifest" href="<?php echo esc_url(get_theme_file_uri('site.webmanifest')); ?>?ver=approved-v11-20261129">
   <!-- ─── Fonts ───────────────────────────────────────────── -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,7 +94,7 @@
     <div class="container">
       <div class="nav__bar">
         <a href="#" class="nav__logo" aria-label="RSSA Lugano — Return to top">
-          <img class="nav__logo-img" src="<?php echo esc_url(rssa_image('image_1')); ?>" alt="<?php echo esc_attr(rssa_image_alt('image_1')); ?>" width="1260" height="580">
+          <img class="nav__logo-img" src="<?php echo esc_url(rssa_image('image_1')); ?>?ver=approved-v11-20261129" alt="<?php echo esc_attr(rssa_image_alt('image_1')); ?>" width="1320" height="580">
         </a>
         <nav class="nav__links" aria-label="Primary">
           <a class="nav__link" href="#about">About</a>
@@ -460,7 +460,7 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a class="footer__logo footer__brand-link" href="#" aria-label="RSSA Lugano — Return to top"><img class="footer__logo-img" src="<?php echo esc_url(get_theme_file_uri('images/rssa-header-light.svg')); ?>" alt="RSSA Lugano" width="1260" height="580" loading="lazy"></a>
+          <a class="footer__logo footer__brand-link" href="#" aria-label="RSSA Lugano — Return to top"><img class="footer__logo-img" src="<?php echo esc_url(get_theme_file_uri('images/rssa-header-light.svg')); ?>?ver=approved-v11-20261129" alt="RSSA Lugano" width="1320" height="580" loading="lazy"></a>
           <p class="footer__tagline"><?php echo rssa_text('text_40'); ?></p>
           <p class="footer__disclaimer"><?php echo rssa_text('text_41'); ?></p>
         </div>
