@@ -7,6 +7,14 @@ if [[ "$mode" != "--preview" && "$mode" != "--publish" && "$mode" != "--repair-p
   echo 'Usage: bash publish.sh --preview | --publish | --repair-permissions'
   exit 2
 fi
+if [[ "$mode" == "--publish" ]]; then
+  revision="$(printenv RSSA_RELEASE_COMMIT || true)"
+  [[ "$revision" =~ ^[a-f0-9]{40}$ ]] || { echo 'Use release.sh: every upload must first be committed and pushed to GitHub.'; exit 1; }
+  repo_dir="$(git -C "$wp_dir" rev-parse --show-toplevel)"
+  [[ "$(git -C "$repo_dir" remote get-url --push origin)" == 'git@github.com:kybeka/rssa-lugano.git' ]] || { echo 'Unexpected GitHub destination; stopped.'; exit 1; }
+  remote_revision="$(git -C "$repo_dir" ls-remote origin refs/heads/main | cut -f1)"
+  [[ "$remote_revision" == "$revision" ]] || { echo 'GitHub main does not match this release. No upload was started.'; exit 1; }
+fi
 for tool in node php sftp; do
   command -v "$tool" >/dev/null || { echo "Required tool is missing: $tool"; exit 1; }
 done
@@ -49,6 +57,7 @@ const themeFiles = [
   "images/aleksandr.jpg",
   "images/alexander-skuratov.jpg",
   "images/antonina-kalinichenko.jpg",
+  "images/antonina-kalinichenko.webp",
   "images/rssa-header.svg",
   "images/rssa-header-light.svg",
   "images/rssa-header-web.png",
@@ -107,7 +116,7 @@ if [[ "$mode" == "--preview" ]]; then
   exit 0
 fi
 if [[ "$mode" == "--repair-permissions" ]]; then
-  echo 'Repairing read permissions on the 18 deployed code and image files only.'
+  echo 'Repairing read permissions on the allowlisted deployed code and image files only.'
   sftp -oBatchMode=no -b "$run_dir/repair.sftp" 'kaplak@usi.ch@rssa.usi.ch'
   echo 'Permissions repaired. Reload https://rssa.usi.ch/'
   exit 0
@@ -117,14 +126,16 @@ printf '\nPublishing to rssa.usi.ch. Enter your USI password when prompted.\n'
 echo 'The Telegram plugin will prune posts beyond the newest six on its next received update.'
 echo 'These are code backups; they do not back up the database or uploaded media.'
 sftp -oBatchMode=no -b "$run_dir/upload.sftp" 'kaplak@usi.ch@rssa.usi.ch'
-echo 'Upload completed. Checking public stylesheet and script...'
+echo 'Upload completed. Checking public assets against the committed release...'
 node - "$run_dir" <<'NODE'
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 (async () => {
   const run = process.argv[2];
-  for (const file of ['style.css','script.js']) {
+  const manifest = JSON.parse(fs.readFileSync(path.join(run, 'manifest.json'), 'utf8'));
+  const files = manifest.filter(item => item.remote.includes('/themes/rssa/') && !item.remote.endsWith('.php')).map(item => item.remote.split('/themes/rssa/')[1]);
+  for (const file of files) {
     const response = await fetch(`https://rssa.usi.ch/wp-content/themes/rssa/${file}?deploy=${Date.now()}`, {signal:AbortSignal.timeout(30000)});
     if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
     const digest = b => crypto.createHash('sha256').update(b).digest('hex');

@@ -333,7 +333,7 @@
             <div class="team-card__photo">
               <img src="<?php echo esc_url(rssa_image('image_7')); ?>"
                    alt="<?php echo esc_attr(rssa_image_alt('image_7')); ?>"
-                   width="1928" height="2571" loading="lazy">
+                   width="960" height="1281" loading="lazy" decoding="async">
             </div>
             <div class="team-card__body">
               <p class="team-card__role"><?php echo rssa_text('text_48'); ?></p>
